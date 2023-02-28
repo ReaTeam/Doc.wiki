@@ -504,9 +504,9 @@ From REAPER v6.75. Some extra infos on the outdated [Cockos Wiki Jesusonic Effec
 
 ![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_Auto_Looper.png)
 
-### Super8 MIDI-controlled synchronized looper (Coc
+### Super8 MIDI-controlled synchronized looper (Cockos)
 
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_Super8_MIDI-controlled_synchronized_looper_(Coc.png)
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_Super8_MIDI-controlled_synchronized_looper_(Cockos).png)
 
 ## MIDI
 
