@@ -508,64 +508,6 @@ From REAPER v6.75. Some extra infos on the outdated [Cockos Wiki Jesusonic Effec
 
 ![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_Super8_MIDI-controlled_synchronized_looper_(Cockos).png)
 
-## MIDI
-
-### MIDI Choke
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Choke.png)
-
-### MIDI Delay
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Delay.png)
-
-### MIDI Note Hold
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Note_Hold.png)
-
-### MIDI Note Randomize
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Note_Randomize.png)
-
-### MIDI Note Repeater
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Note_Repeater.png)
-
-### MIDI Note-On Delay
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Note-On_Delay.png)
-
-### MIDI Snap To Key
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Snap_To_Key.png)
-
-### MIDI Tool
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Tool.png)
-
-### MIDI Tool v2
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Tool_v2.png)
-
-### MIDI Transpose Notes
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Transpose_Notes.png)
-
-### MIDI Velocity and Timing Humanizer
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Velocity_and_Timing_Humanizer.png)
-
-### MIDI Velocity Control
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Velocity_Control.png)
-
-### MIDI Velocity ScalerCompressor
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Velocity_ScalerCompressor.png)
-
-### MIDI Velocity Variation Generator
-
-![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Velocity_Variation_Generator.png)
-
 ## MIDI Analytics
 
 ### MIDI Examiner
@@ -659,6 +601,64 @@ From REAPER v6.75. Some extra infos on the outdated [Cockos Wiki Jesusonic Effec
 ### MIDI Sequencer Megababy
 
 ![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Sequencer_Megababy.png)
+
+## MIDI Transformers
+
+### MIDI Choke
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Choke.png)
+
+### MIDI Delay
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Delay.png)
+
+### MIDI Note Hold
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Note_Hold.png)
+
+### MIDI Note Randomize
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Note_Randomize.png)
+
+### MIDI Note Repeater
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Note_Repeater.png)
+
+### MIDI Note-On Delay
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Note-On_Delay.png)
+
+### MIDI Snap To Key
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Snap_To_Key.png)
+
+### MIDI Tool
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Tool.png)
+
+### MIDI Tool v2
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Tool_v2.png)
+
+### MIDI Transpose Notes
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Transpose_Notes.png)
+
+### MIDI Velocity and Timing Humanizer
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Velocity_and_Timing_Humanizer.png)
+
+### MIDI Velocity Control
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Velocity_Control.png)
+
+### MIDI Velocity ScalerCompressor
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Velocity_ScalerCompressor.png)
+
+### MIDI Velocity Variation Generator
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Velocity_Variation_Generator.png)
 
 ## MTC
 
