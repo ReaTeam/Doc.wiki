@@ -1,4 +1,6 @@
-From REAPER v6.75. Some extra infos on the outdated [Cockos Wiki Jesusonic Effects Documentation](https://wiki.cockos.com/wiki/index.php/Jesusonic_Effects_Documentation) page.
+From REAPER v6.75.
+
+Some extra infos can be found on the outdated [Cockos Wiki Jesusonic Effects Documentation](https://wiki.cockos.com/wiki/index.php/Jesusonic_Effects_Documentation) page.
 
 ## Amp Sim
 
@@ -10,7 +12,7 @@ From REAPER v6.75. Some extra infos on the outdated [Cockos Wiki Jesusonic Effec
 
 ![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_Convolution_Dual_Amp_Modeler.png)
 
-## Analytics
+## Analysis
 
 ### Audio Statistics
 
@@ -607,6 +609,12 @@ From REAPER v6.75. Some extra infos on the outdated [Cockos Wiki Jesusonic Effec
 ### MIDI Choke
 
 ![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Choke.png)
+
+### MIDI Choke Group
+
+Introduced in v7.73.
+
+![img](https://raw.githubusercontent.com/ReaTeam/Doc/master/images/JSFX/JS_MIDI_Choke_Group.png)
 
 ### MIDI Delay
 
