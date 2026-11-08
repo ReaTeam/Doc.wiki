@@ -2,8 +2,6 @@
 
 Some extra infos can be found on the outdated [Cockos Wiki Jesusonic Effects Documentation](https://wiki.cockos.com/wiki/index.php/Jesusonic_Effects_Documentation) page.
 
-**Update REAPER v7.83**: a set of JSFX plugins made by chmaha are now included. They are not yet part of this document. See the release article by ReaperTips page for more infos: [REAPER 7.83 comes with 39 new free plugins?](https://reapertips.com/post/reaper-7-83-chmaha-plugins#the-other-instruments)
-
 ## Amp Sim
 
 ### Convolution AmpCab Modeler
